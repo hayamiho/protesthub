@@ -58,8 +58,9 @@ function generate() {
             content = content.split(placeholder).join(replacements[placeholder]);
         });
 
-        // 書き出し
-        fs.writeFileSync(outputPath, content, 'utf8');
+        // 書き出し（Windows環境でのGit CRLF警告を防ぐため改行コードをCRLFに統一）
+        const crlfContent = content.replace(/\r?\n/g, '\r\n');
+        fs.writeFileSync(outputPath, crlfContent, 'utf8');
         console.log(`[${count + 1}/${data.length}] Generated: ${outputFileName}`);
         count++;
     });

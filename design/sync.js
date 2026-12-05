@@ -111,8 +111,11 @@ async function sync() {
             console.log(`Latest file in sync: ${files[files.length - 1]}`);
         }
 
+        // 改行コードをCRLFに統一する補助関数（Windows環境でのGit CRLF警告防止）
+        const toCrlf = (str) => str.replace(/\r?\n/g, '\r\n');
+
         // data.json の更新
-        fs.writeFileSync(DATA_JSON, JSON.stringify(data, null, 4), 'utf8');
+        fs.writeFileSync(DATA_JSON, toCrlf(JSON.stringify(data, null, 4)), 'utf8');
         console.log(`Updated: ${DATA_JSON}`);
 
         // data.js の更新 (CORS対策用)
@@ -204,7 +207,7 @@ async function sync() {
     POSTERS_DATA.filter = () => [];
 })();`;
         const jsContent = `const POSTERS_DATA = ${JSON.stringify(data, null, 4)};\n${singlePageHelper}\n`;
-        fs.writeFileSync(DATA_JS, jsContent, 'utf8');
+        fs.writeFileSync(DATA_JS, toCrlf(jsContent), 'utf8');
         console.log(`Updated: ${DATA_JS}`);
 
         console.log('--- Sync Finished Successfully ---');
