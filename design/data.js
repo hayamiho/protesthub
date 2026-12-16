@@ -3520,6 +3520,25 @@ const POSTERS_DATA = [
         "url": "https://x.com/hiwkbnn",
         "og_title": "",
         "og_desc": ""
+    },
+    {
+        "file": "pl-000043-a.png",
+        "set": "",
+        "wall": "",
+        "color": "白",
+        "title": "国会前集合フォトフレーム めちゃくちゃな政治に抗議",
+        "desc": "3536×5000px（高解像度）<br/>A1対応の<a href=\"https://www.protesthub.jp/design/images/pl-000043-a.pdf\" target=\"_blank\">PDFデータ</a>もあります。",
+        "cat": "デモ",
+        "tags": [
+            "日本語",
+            "縦",
+            "Instagram",
+            "フォトフレーム"
+        ],
+        "by": "ykhre",
+        "url": "https://x.com/ykhre",
+        "og_title": "",
+        "og_desc": ""
     }
 ];
 
