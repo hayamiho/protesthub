@@ -9,8 +9,43 @@ document.addEventListener('DOMContentLoaded', () => {
     // 作家専用ページ（xxx.html / ?by=xxx）を持つ作家リスト
     const AUTHOR_PAGES = [
         'protesthub_jp',
-        'indigorosa33'
+        'indigorosa33',
+        'hiwkbnn'
     ];
+
+    // ファイル名からシリーズID（例: pl-000042）を取得
+    function getSeriesId(poster) {
+        if (poster.id) return poster.id;
+        const m = poster.file && poster.file.match(/([a-z]{2}-\d{6})/i);
+        return m ? m[1] : null;
+    }
+
+    // set列の値（例: "1", "1*", "2*"）を解析し、セット番号と親指定フラグ(*)を返す
+    function parseSetInfo(setVal) {
+        if (setVal === undefined || setVal === null) return null;
+        const raw = String(setVal).trim();
+        if (!raw) return null;
+        const isMain = raw.endsWith("*");
+        const groupId = (isMain ? raw.slice(0, -1) : raw).trim();
+        if (!groupId) return null;
+        return { groupId, isMain };
+    }
+
+    // セット識別キー（例: "pl-000042__set_1"）を返す
+    function getSetKey(poster) {
+        const setInfo = parseSetInfo(poster.set);
+        if (!setInfo) return null;
+        const seriesId = getSeriesId(poster);
+        return seriesId ? `${seriesId}__set_${setInfo.groupId}` : null;
+    }
+
+    // 同一デザイン識別キー（セット作品ならセットキー、通常作品ならID＋タイトル）を返す
+    function getDesignKey(poster) {
+        const setKey = getSetKey(poster);
+        if (setKey) return setKey;
+        const seriesId = getSeriesId(poster) || poster.file;
+        return `${seriesId}__${poster.title || ''}`;
+    }
 
     let posters = typeof POSTERS_DATA !== 'undefined' ? POSTERS_DATA : [];
     // wall="1" が設定されている作家を自動検出（その作家は wall="1" のみ通常ウォールに表示）
@@ -83,16 +118,18 @@ document.addEventListener('DOMContentLoaded', () => {
         creatorLink.textContent = poster.by ? `@${poster.by}` : "-";
         creatorLink.href = poster.url || "#";
 
-        // バリエーション（同じIDシリーズ＆同じタイトル）- サムネイルはwebp
+        // バリエーション（同じセットグループ、または同じIDシリーズ＆同じタイトル）- サムネイルはwebp
         const variantList = document.querySelector("#variant-list");
         const variantSection = variantList ? variantList.parentElement : null;
-        const id = poster.id || (poster.file.match(/([a-z]{2}-\d{6})/i) ? poster.file.match(/([a-z]{2}-\d{6})/i)[1] : null);
+        const id = getSeriesId(poster);
+        const currentSetKey = getSetKey(poster);
 
         variantList.innerHTML = "";
-        if (id) {
+        if (id || currentSetKey) {
             const variants = posters.filter(p => {
-                const pId = p.id || (p.file.match(/([a-z]{2}-\d{6})/i) ? p.file.match(/([a-z]{2}-\d{6})/i)[1] : null);
-                return pId === id && p.title === poster.title;
+                if (currentSetKey && getSetKey(p) === currentSetKey) return true;
+                const pId = getSeriesId(p);
+                return id && pId === id && p.title === poster.title;
             });
             if (variants.length > 1) {
                 if (variantSection) variantSection.style.display = "";
@@ -126,24 +163,18 @@ document.addEventListener('DOMContentLoaded', () => {
         if (poster.by) {
             const sameAuthor = posters.filter(p => p.by === poster.by);
             const uniqueDesigns = [];
+            const seenDesignKeys = new Set();
 
             sameAuthor.forEach(p => {
-                const designId = p.id || (p.file.match(/([a-z]{2}-\d{6})/i) ? p.file.match(/([a-z]{2}-\d{6})/i)[1] : p.file);
-                const designKey = `${designId}__${p.title || ''}`;
-                if (!uniqueDesigns.some(item => {
-                    const itemId = item.id || (item.file.match(/([a-z]{2}-\d{6})/i) ? item.file.match(/([a-z]{2}-\d{6})/i)[1] : item.file);
-                    return `${itemId}__${item.title || ''}` === designKey;
-                })) {
+                const designKey = getDesignKey(p);
+                if (!seenDesignKeys.has(designKey)) {
+                    seenDesignKeys.add(designKey);
                     uniqueDesigns.push(p);
                 }
             });
 
-            const currentDesignId = id || poster.file;
-            const currentDesignKey = `${currentDesignId}__${poster.title || ''}`;
-            const filteredDesigns = uniqueDesigns.filter(p => {
-                const pDesignId = p.id || (p.file.match(/([a-z]{2}-\d{6})/i) ? p.file.match(/([a-z]{2}-\d{6})/i)[1] : p.file);
-                return `${pDesignId}__${p.title || ''}` !== currentDesignKey;
-            });
+            const currentDesignKey = getDesignKey(poster);
+            const filteredDesigns = uniqueDesigns.filter(p => getDesignKey(p) !== currentDesignKey);
 
             filteredDesigns.forEach(v => {
                 const img = document.createElement("img");
@@ -317,24 +348,20 @@ document.addEventListener('DOMContentLoaded', () => {
             columns.push(col);
         }
 
-        const renderedSeries = new Set();
+        const renderedSets = new Set();
         const itemsToRender = [];
         const isSearching = !!(search && search.value.trim()) || !!activeColor;
 
         filteredPosters.forEach((poster) => {
-            const hasSet = !isSearching && (poster.set === "1" || poster.set === 1);
-            if (hasSet) {
-                const seriesId = poster.file.match(/([a-z]{2}-\d{6})/i)?.[1];
-                if (!seriesId || renderedSeries.has(seriesId)) return;
-                renderedSeries.add(seriesId);
+            const setKey = !isSearching ? getSetKey(poster) : null;
+            if (setKey) {
+                if (renderedSets.has(setKey)) return;
+                renderedSets.add(setKey);
 
-                const members = posters
-                    .filter(p => (p.set === "1" || p.set === 1)
-                        && p.file.match(/([a-z]{2}-\d{6})/i)?.[1] === seriesId)
-                    .sort((a, b) => a.file.localeCompare(b.file));
-
-                const main = members[0];
-                const subs = members.slice(1);
+                // スプレッドシート順（posters配列順）を維持し、* 付きを優先して親に選ぶ
+                const members = posters.filter(p => getSetKey(p) === setKey);
+                const main = members.find(p => parseSetInfo(p.set)?.isMain) || members[0];
+                const subs = members.filter(p => p !== main);
                 itemsToRender.push({ type: 'set', main, subs });
             } else {
                 itemsToRender.push({ type: 'single', poster });

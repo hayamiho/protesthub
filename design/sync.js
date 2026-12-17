@@ -138,13 +138,47 @@ async function sync() {
     const currentId = currentIdMatch ? currentIdMatch[1] : currentFile;
 
     const toWebp = (filename) => filename.replace(/\\.[^/.]+$/, ".webp");
-    const AUTHOR_PAGES = ['protesthub_jp', 'indigorosa33'];
+    const AUTHOR_PAGES = ['protesthub_jp', 'indigorosa33', 'hiwkbnn'];
 
-    // 1. バリエーション（同じIDシリーズ かつ 同じタイトル）
+    const getSeriesId = (p) => {
+        if (!p) return null;
+        if (p.id) return p.id;
+        const m = p.file && p.file.match(/([a-z]{2}-\\d{6})/i);
+        return m ? m[1] : null;
+    };
+
+    const parseSetInfo = (setVal) => {
+        if (setVal === undefined || setVal === null) return null;
+        const raw = String(setVal).trim();
+        if (!raw) return null;
+        const isMain = raw.endsWith("*");
+        const groupId = (isMain ? raw.slice(0, -1) : raw).trim();
+        if (!groupId) return null;
+        return { groupId, isMain };
+    };
+
+    const getSetKey = (p) => {
+        const setInfo = parseSetInfo(p && p.set);
+        if (!setInfo) return null;
+        const seriesId = getSeriesId(p);
+        return seriesId ? \`\${seriesId}__set_\${setInfo.groupId}\` : null;
+    };
+
+    const getDesignKey = (p) => {
+        const setKey = getSetKey(p);
+        if (setKey) return setKey;
+        const seriesId = getSeriesId(p) || (p && p.file) || '';
+        return \`\${seriesId}__\${(p && p.title) || ''}\`;
+    };
+
+    const currentSetKey = getSetKey(currentPoster);
+
+    // 1. バリエーション（同じセットグループ、または同じIDシリーズ かつ 同じタイトル）
     const variants = POSTERS_DATA.filter(p => {
-        const m = p.file.match(/([a-z]{2}-\\d{6})/i);
-        const pId = m ? m[1] : p.file;
-        return pId === currentId && p.title === currentTitle && p.file !== currentFile;
+        if (p.file === currentFile) return false;
+        if (currentSetKey && getSetKey(p) === currentSetKey) return true;
+        const pId = getSeriesId(p) || p.file;
+        return pId === currentId && p.title === currentTitle;
     });
 
     const variantList = document.getElementById('variant-list');
@@ -163,16 +197,14 @@ async function sync() {
         }
     }
 
-    // 2. 作者の他作品（ID＋タイトルで重複排除し、全件をスクロール枠内に表示）
-    const currentDesignKey = \`\${currentId}__\${currentTitle}\`;
+    // 2. 作者の他作品（セットキー、またはID＋タイトルで重複排除し、全件をスクロール枠内に表示）
+    const currentDesignKey = currentPoster ? getDesignKey(currentPoster) : \`\${currentId}__\${currentTitle}\`;
     const sameAuthor = POSTERS_DATA.filter(p => p.by === currentBy);
     const uniqueAuthorWorks = [];
     const seenKeys = new Set([currentDesignKey]);
 
     sameAuthor.forEach(p => {
-        const m = p.file.match(/([a-z]{2}-\\d{6})/i);
-        const id = m ? m[1] : p.file;
-        const key = \`\${id}__\${p.title || ''}\`;
+        const key = getDesignKey(p);
         if (!seenKeys.has(key)) {
             uniqueAuthorWorks.push(p);
             seenKeys.add(key);
