@@ -3314,7 +3314,7 @@ const POSTERS_DATA = [
     {
         "file": "pl-000042-a.png",
         "set": "",
-        "wall": "",
+        "wall": "1",
         "color": "赤",
         "title": "NO WAR せんそう はんたい",
         "desc": "3535×5000px　A3/A4兼用<br/>良識の範囲内でご活用ください。著作権は放棄しておりません（改変・無断転載・AI編集学習等不可）<br/><br/>関連タグ<br/><a href=\"https://x.com/hashtag/%E7%8C%AB%E3%82%92%E6%B3%A3%E3%81%8B%E3%81%9B%E3%82%8B%E6%94%BF%E6%B2%BB%E3%81%AF%E3%81%84%E3%82%89%E3%81%AA%E3%81%84?src=hashtag_click\" target=\"_blank\">#猫を泣かせる政治はいらない</a><br/><a href=\"https://x.com/hashtag/%E3%81%9B%E3%83%BC%E3%81%AE%E3%81%A7%E8%A8%80%E3%81%A3%E3%81%A6%E3%81%93%E6%88%A6%E4%BA%89%E5%8F%8D%E5%AF%BE?src=hashtag_click\" target=\"_blank\">#せーので言ってこ戦争反対</a><br/><a href=\"https://x.com/hashtag/%E5%8F%8D%E6%88%A6%E3%82%B0%E3%83%83%E3%82%BA%E9%83%A8?src=hashtag_click\" target=\"_blank\">#反戦グッズ部</a>",
@@ -3335,7 +3335,7 @@ const POSTERS_DATA = [
     {
         "file": "pl-000042-b.png",
         "set": "",
-        "wall": "",
+        "wall": "1",
         "color": "黄",
         "title": "NO WAR せんそう はんたい",
         "desc": "3535×5000px　A3/A4兼用<br/>良識の範囲内でご活用ください。著作権は放棄しておりません（改変・無断転載・AI編集学習等不可）<br/><br/>関連タグ<br/><a href=\"https://x.com/hashtag/%E7%8C%AB%E3%82%92%E6%B3%A3%E3%81%8B%E3%81%9B%E3%82%8B%E6%94%BF%E6%B2%BB%E3%81%AF%E3%81%84%E3%82%89%E3%81%AA%E3%81%84?src=hashtag_click\" target=\"_blank\">#猫を泣かせる政治はいらない</a><br/><a href=\"https://x.com/hashtag/%E3%81%9B%E3%83%BC%E3%81%AE%E3%81%A7%E8%A8%80%E3%81%A3%E3%81%A6%E3%81%93%E6%88%A6%E4%BA%89%E5%8F%8D%E5%AF%BE?src=hashtag_click\" target=\"_blank\">#せーので言ってこ戦争反対</a><br/><a href=\"https://x.com/hashtag/%E5%8F%8D%E6%88%A6%E3%82%B0%E3%83%83%E3%82%BA%E9%83%A8?src=hashtag_click\" target=\"_blank\">#反戦グッズ部</a>",
@@ -3356,7 +3356,7 @@ const POSTERS_DATA = [
     {
         "file": "pl-000042-c.png",
         "set": "",
-        "wall": "",
+        "wall": "1",
         "color": "青",
         "title": "NO WAR せんそう はんたい",
         "desc": "3535×5000px　A3/A4兼用<br/>良識の範囲内でご活用ください。著作権は放棄しておりません（改変・無断転載・AI編集学習等不可）<br/><br/>関連タグ<br/><a href=\"https://x.com/hashtag/%E7%8C%AB%E3%82%92%E6%B3%A3%E3%81%8B%E3%81%9B%E3%82%8B%E6%94%BF%E6%B2%BB%E3%81%AF%E3%81%84%E3%82%89%E3%81%AA%E3%81%84?src=hashtag_click\" target=\"_blank\">#猫を泣かせる政治はいらない</a><br/><a href=\"https://x.com/hashtag/%E3%81%9B%E3%83%BC%E3%81%AE%E3%81%A7%E8%A8%80%E3%81%A3%E3%81%A6%E3%81%93%E6%88%A6%E4%BA%89%E5%8F%8D%E5%AF%BE?src=hashtag_click\" target=\"_blank\">#せーので言ってこ戦争反対</a><br/><a href=\"https://x.com/hashtag/%E5%8F%8D%E6%88%A6%E3%82%B0%E3%83%83%E3%82%BA%E9%83%A8?src=hashtag_click\" target=\"_blank\">#反戦グッズ部</a>",
@@ -3606,7 +3606,7 @@ const POSTERS_DATA = [
     {
         "file": "pl-000042-n.png",
         "set": "",
-        "wall": "",
+        "wall": "1",
         "color": "黄",
         "title": "#MeToo #WithYou すべての人が安心して暮らせる社会を",
         "desc": "3535×5000px（高解像度）<br/>良識の範囲内でご活用ください。著作権は放棄しておりません（改変・無断転載・AI編集学習等不可）<br/><br/>関連タグ<br/><a href=\"https://x.com/hashtag/%E7%8C%AB%E3%82%92%E6%B3%A3%E3%81%8B%E3%81%9B%E3%82%8B%E6%94%BF%E6%B2%BB%E3%81%AF%E3%81%84%E3%82%89%E3%81%AA%E3%81%84?src=hashtag_click\" target=\"_blank\">#猫を泣かせる政治はいらない</a><br/><a href=\"https://x.com/hashtag/MeToo?src=hashtag_click\" target=\"_blank\">#MeToo</a><br/><a href=\"https://x.com/hashtag/withyou?src=hashtag_click\" target=\"_blank\">#WithYou",
@@ -3627,7 +3627,7 @@ const POSTERS_DATA = [
     {
         "file": "pl-000042-o.png",
         "set": "",
-        "wall": "",
+        "wall": "1",
         "color": "黄|桃",
         "title": "#MeToo #WithYou すべての人が安心して暮らせる社会を",
         "desc": "3535×5000px（高解像度）<br/>良識の範囲内でご活用ください。著作権は放棄しておりません（改変・無断転載・AI編集学習等不可）<br/><br/>関連タグ<br/><a href=\"https://x.com/hashtag/%E7%8C%AB%E3%82%92%E6%B3%A3%E3%81%8B%E3%81%9B%E3%82%8B%E6%94%BF%E6%B2%BB%E3%81%AF%E3%81%84%E3%82%89%E3%81%AA%E3%81%84?src=hashtag_click\" target=\"_blank\">#猫を泣かせる政治はいらない</a><br/><a href=\"https://x.com/hashtag/MeToo?src=hashtag_click\" target=\"_blank\">#MeToo</a><br/><a href=\"https://x.com/hashtag/withyou?src=hashtag_click\" target=\"_blank\">#WithYou",
@@ -3648,7 +3648,7 @@ const POSTERS_DATA = [
     {
         "file": "pl-000042-p.png",
         "set": "",
-        "wall": "",
+        "wall": "1",
         "color": "緑",
         "title": "#FreePalestine パレスチナ･ガザに自由と平和を",
         "desc": "3535×5000px（高解像度）<br/>良識の範囲内でご活用ください。著作権は放棄しておりません（改変・無断転載・AI編集学習等不可）<br/><br/>関連タグ<br/><a href=\"https://x.com/hashtag/%E7%8C%AB%E3%82%92%E6%B3%A3%E3%81%8B%E3%81%9B%E3%82%8B%E6%94%BF%E6%B2%BB%E3%81%AF%E3%81%84%E3%82%89%E3%81%AA%E3%81%84?src=hashtag_click\" target=\"_blank\">#猫を泣かせる政治はいらない</a><br/><a href=\"https://x.com/hashtag/FreePalestine?src=hashtag_click\" target=\"_blank\">#FreePalestine</a>",
@@ -3747,7 +3747,7 @@ const POSTERS_DATA = [
     {
         "file": "pl-000042-u.png",
         "set": "",
-        "wall": "",
+        "wall": "1",
         "color": "青|黒",
         "title": "勝手に決めるな！",
         "desc": "3535×5000px（高解像度）<br/>良識の範囲内でご活用ください。著作権は放棄しておりません（改変・無断転載・AI編集学習等不可）<br/><br/>関連タグ<br/><a href=\"https://x.com/hashtag/%E7%8C%AB%E3%82%92%E6%B3%A3%E3%81%8B%E3%81%9B%E3%82%8B%E6%94%BF%E6%B2%BB%E3%81%AF%E3%81%84%E3%82%89%E3%81%AA%E3%81%84?src=hashtag_click\" target=\"_blank\">#猫を泣かせる政治はいらない</a><br/><a href=\"https://x.com/hashtag/%E3%81%9B%E3%83%BC%E3%81%AE%E3%81%A7%E8%A8%80%E3%81%A3%E3%81%A6%E3%81%93%E6%88%A6%E4%BA%89%E5%8F%8D%E5%AF%BE?src=hashtag_click\" target=\"_blank\">#せーので言ってこ戦争反対</a><br/><a href=\"https://x.com/hashtag/%E5%8F%8D%E6%88%A6%E3%82%B0%E3%83%83%E3%82%BA%E9%83%A8?src=hashtag_click\" target=\"_blank\">#反戦グッズ部</a>",
@@ -3764,7 +3764,7 @@ const POSTERS_DATA = [
     {
         "file": "pl-000042-v.png",
         "set": "",
-        "wall": "",
+        "wall": "1",
         "color": "白",
         "title": "米国産 生じゃがいも 輸入に反対！！日本の農家とじゃがいもを守りたい",
         "desc": "3535×5000px（高解像度）<br/>良識の範囲内でご活用ください。著作権は放棄しておりません（改変・無断転載・AI編集学習等不可）",
@@ -3784,7 +3784,7 @@ const POSTERS_DATA = [
     {
         "file": "pl-000042-w.png",
         "set": "",
-        "wall": "",
+        "wall": "1",
         "color": "灰|橙",
         "title": "民意を削るな！#比例定数削減反対",
         "desc": "3535×5000px（高解像度）<br/>良識の範囲内でご活用ください。著作権は放棄しておりません（改変・無断転載・AI編集学習等不可）<br/><br/>関連タグ<br/><a href=\"https://x.com/hashtag/%E7%8C%AB%E3%82%92%E6%B3%A3%E3%81%8B%E3%81%9B%E3%82%8B%E6%94%BF%E6%B2%BB%E3%81%AF%E3%81%84%E3%82%89%E3%81%AA%E3%81%84?src=hashtag_click\" target=\"_blank\">#猫を泣かせる政治はいらない</a><br/><a href=\"https://x.com/hashtag/%E3%81%9B%E3%83%BC%E3%81%AE%E3%81%A7%E8%A8%80%E3%81%A3%E3%81%A6%E3%81%93%E6%88%A6%E4%BA%89%E5%8F%8D%E5%AF%BE?src=hashtag_click\" target=\"_blank\">#せーので言ってこ戦争反対</a><br/><a href=\"https://x.com/hashtag/%E5%8F%8D%E6%88%A6%E3%82%B0%E3%83%83%E3%82%BA%E9%83%A8?src=hashtag_click\" target=\"_blank\">#反戦グッズ部</a>",
@@ -3822,7 +3822,7 @@ const POSTERS_DATA = [
     {
         "file": "pl-000042-y.png",
         "set": "1",
-        "wall": "",
+        "wall": "1",
         "color": "青",
         "title": "＜チラシ表＞その改憲、誰のため？「国のため」だけじゃない。私たちに何が起こるのか考えよう。",
         "desc": "3535×5000px（高解像度）<br/>良識の範囲内でご活用ください。著作権は放棄しておりません（改変・無断転載・AI編集学習等不可）<br/><br/>PDF＋トンボつき入稿PDFは<a href=\"https://note.com/nitamame/n/nfcad43bbea06\" target=\"_blank\">note</a>から。<br/>関連タグ<br/><a href=\"https://x.com/hashtag/%E3%81%9B%E3%83%BC%E3%81%AE%E3%81%A7%E8%A8%80%E3%81%A3%E3%81%A6%E3%81%93%E6%88%A6%E4%BA%89%E5%8F%8D%E5%AF%BE?src=hashtag_click\" target=\"_blank\">#せーので言ってこ戦争反対</a><br/><a href=\"https://x.com/hashtag/%E8%87%AA%E6%B0%91%E5%85%9A%E7%84%A1%E7%90%86%E3%81%99%E3%81%8E%E3%83%9D%E3%82%B9%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E9%83%A8?src=hashtag_click\" target=\"_blank\">#自民党無理すぎポスティング部</a>",
@@ -3844,7 +3844,7 @@ const POSTERS_DATA = [
     {
         "file": "pl-000042-z.png",
         "set": "1",
-        "wall": "",
+        "wall": "1",
         "color": "青",
         "title": "＜チラシ裏＞いま、国会で「憲法を変えよう」という動きが加速しています。",
         "desc": "3535×5000px（高解像度）<br/>良識の範囲内でご活用ください。著作権は放棄しておりません（改変・無断転載・AI編集学習等不可）<br/><br/>PDF＋トンボつき入稿PDFは<a href=\"https://note.com/nitamame/n/nfcad43bbea06\" target=\"_blank\">note</a>から。<br/>関連タグ<br/><a href=\"https://x.com/hashtag/%E3%81%9B%E3%83%BC%E3%81%AE%E3%81%A7%E8%A8%80%E3%81%A3%E3%81%A6%E3%81%93%E6%88%A6%E4%BA%89%E5%8F%8D%E5%AF%BE?src=hashtag_click\" target=\"_blank\">#せーので言ってこ戦争反対</a><br/><a href=\"https://x.com/hashtag/%E8%87%AA%E6%B0%91%E5%85%9A%E7%84%A1%E7%90%86%E3%81%99%E3%81%8E%E3%83%9D%E3%82%B9%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E9%83%A8?src=hashtag_click\" target=\"_blank\">#自民党無理すぎポスティング部</a>",
@@ -3866,7 +3866,7 @@ const POSTERS_DATA = [
     {
         "file": "pl-000042-aa.png",
         "set": "2",
-        "wall": "",
+        "wall": "1",
         "color": "黄",
         "title": "＜チラシ表＞改憲はアップデート？それ、改悪かもよ。憲法改正の危険性について、知って、考えて、声を上げよう。",
         "desc": "3535×5000px（高解像度）<br/>良識の範囲内でご活用ください。著作権は放棄しておりません（改変・無断転載・AI編集学習等不可）<br/><br/>PDF＋トンボつき入稿PDFは<a href=\"https://note.com/nitamame/n/nfcad43bbea06\" target=\"_blank\">note</a>から。<br/>関連タグ<br/><a href=\"https://x.com/hashtag/%E3%81%9B%E3%83%BC%E3%81%AE%E3%81%A7%E8%A8%80%E3%81%A3%E3%81%A6%E3%81%93%E6%88%A6%E4%BA%89%E5%8F%8D%E5%AF%BE?src=hashtag_click\" target=\"_blank\">#せーので言ってこ戦争反対</a><br/><a href=\"https://x.com/hashtag/%E8%87%AA%E6%B0%91%E5%85%9A%E7%84%A1%E7%90%86%E3%81%99%E3%81%8E%E3%83%9D%E3%82%B9%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E9%83%A8?src=hashtag_click\" target=\"_blank\">#自民党無理すぎポスティング部</a>",
@@ -3888,7 +3888,7 @@ const POSTERS_DATA = [
     {
         "file": "pl-000042-ab.png",
         "set": "2",
-        "wall": "",
+        "wall": "1",
         "color": "黄",
         "title": "＜チラシ裏＞戦争への準備が、すでに進んでいます！あなたも、声を上げてください",
         "desc": "3535×5000px（高解像度）<br/>良識の範囲内でご活用ください。著作権は放棄しておりません（改変・無断転載・AI編集学習等不可）<br/><br/>PDF＋トンボつき入稿PDFは<a href=\"https://note.com/nitamame/n/nfcad43bbea06\" target=\"_blank\">note</a>から。<br/>関連タグ<br/><a href=\"https://x.com/hashtag/%E3%81%9B%E3%83%BC%E3%81%AE%E3%81%A7%E8%A8%80%E3%81%A3%E3%81%A6%E3%81%93%E6%88%A6%E4%BA%89%E5%8F%8D%E5%AF%BE?src=hashtag_click\" target=\"_blank\">#せーので言ってこ戦争反対</a><br/><a href=\"https://x.com/hashtag/%E8%87%AA%E6%B0%91%E5%85%9A%E7%84%A1%E7%90%86%E3%81%99%E3%81%8E%E3%83%9D%E3%82%B9%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E9%83%A8?src=hashtag_click\" target=\"_blank\">#自民党無理すぎポスティング部</a>",
@@ -3910,7 +3910,7 @@ const POSTERS_DATA = [
     {
         "file": "pl-000042-ac.png",
         "set": "",
-        "wall": "",
+        "wall": "1",
         "color": "青",
         "title": "辺野古新基地建設 NO！辺野古新基地建設に反対します",
         "desc": "3535×5000px（高解像度）<br/>良識の範囲内でご活用ください。著作権は放棄しておりません（改変・無断転載・AI編集学習等不可）<br/><br/>関連タグ<br/><a href=\"https://x.com/hashtag/%E3%81%9B%E3%83%BC%E3%81%AE%E3%81%A7%E8%A8%80%E3%81%A3%E3%81%A6%E3%81%93%E6%88%A6%E4%BA%89%E5%8F%8D%E5%AF%BE?src=hashtag_click\" target=\"_blank\">#せーので言ってこ戦争反対</a>",
@@ -3933,7 +3933,7 @@ const POSTERS_DATA = [
     {
         "file": "pl-000042-ad.png",
         "set": "",
-        "wall": "",
+        "wall": "1",
         "color": "白",
         "title": "反戦",
         "desc": "3535×5000px（高解像度）<br/>良識の範囲内でご活用ください。著作権は放棄しておりません（改変・無断転載・AI編集学習等不可）<br/><br/>関連タグ<br/><a href=\"https://x.com/hashtag/%E3%81%9B%E3%83%BC%E3%81%AE%E3%81%A7%E8%A8%80%E3%81%A3%E3%81%A6%E3%81%93%E6%88%A6%E4%BA%89%E5%8F%8D%E5%AF%BE?src=hashtag_click\" target=\"_blank\">#せーので言ってこ戦争反対</a>",
